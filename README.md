@@ -31,7 +31,7 @@
 
 | Sport/Rank | Latest matchup | Result | Season |
 |---|---|---|:--:|
-| 🏈 Football (#7) | UT vs. LSU | 🟢 W 27-13 - November 21 | 9-2 |
+| 🏈 Football (#7) | UT @ Vanderbilt | 🟢 W 26-12 - November 28 | 9-2 |
 | 🏀 Men's Basketball (#9) | UT @ Louisville | 🔴 L 64-84 - November 27 | 5-0 |
 | 🏀 Lady Vols Basketball | UT @ FGCU | 🟢 W 88-80 - November 27 | 7-1 |
 | ⚾ Baseball | UT @ VCU | 🔴 L 4-5 - May 30 | 38-22 |
@@ -39,10 +39,10 @@
 
 `WW91IGZvdW5kIGl0LCB5YXkuLi4uIPCfpZo=`
 
-**⏱️ Days since my last public contribution:** `68`
+**⏱️ Days since my last public contribution:** `69`
 > …but don't be fooled - legit contributions all ship to 🔒 **SECRET** private repos.
 
-**🧠 Fact of the day:** Python is named after Monty Python, not the snake.
+**🧠 Fact of the day:** The '@' in email was chosen by Ray Tomlinson in 1971 because it was unlikely to appear in names.
 
 <!-- PROFILE:END -->
 

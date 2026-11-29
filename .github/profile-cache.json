@@ -2,31 +2,31 @@
   "contrib_anchor": "2026-09-21",
   "scores": {
     "football": {
-      "matchup": "UT vs. LSU",
-      "result": "🟢 W 27-13",
-      "stakes": "November 21",
-      "game_id": "6603822",
+      "matchup": "UT @ Vanderbilt",
+      "result": "🟢 W 26-12",
+      "stakes": "November 28",
+      "game_id": "6604032",
       "slot_watermark": "2026-11-24",
       "record": "9-2",
-      "fetched": "2026-11-28"
+      "fetched": "2026-11-29"
     },
     "mbb": {
       "matchup": "UT @ Louisville",
       "result": "🔴 L 64-84",
       "stakes": "November 27",
       "game_id": "6664119",
-      "slot_watermark": "2026-11-28",
+      "slot_watermark": "2026-11-29",
       "record": "5-0",
-      "fetched": "2026-11-28"
+      "fetched": "2026-11-29"
     },
     "wbb": {
       "matchup": "UT @ FGCU",
       "result": "🟢 W 88-80",
       "stakes": "November 27",
       "game_id": "6647044",
-      "slot_watermark": "2026-11-28",
+      "slot_watermark": "2026-11-29",
       "record": "7-1",
-      "fetched": "2026-11-28"
+      "fetched": "2026-11-29"
     },
     "baseball": {
       "matchup": "UT @ VCU",
