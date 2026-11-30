@@ -7,26 +7,26 @@
       "stakes": "November 28",
       "game_id": "6604032",
       "slot_watermark": "2026-11-24",
-      "record": "9-2",
-      "fetched": "2026-11-29"
+      "record": "10-2",
+      "fetched": "2026-11-30"
     },
     "mbb": {
       "matchup": "UT @ Louisville",
       "result": "🔴 L 64-84",
       "stakes": "November 27",
       "game_id": "6664119",
-      "slot_watermark": "2026-11-29",
+      "slot_watermark": "2026-11-30",
       "record": "5-0",
-      "fetched": "2026-11-29"
+      "fetched": "2026-11-30"
     },
     "wbb": {
-      "matchup": "UT @ FGCU",
-      "result": "🟢 W 88-80",
-      "stakes": "November 27",
-      "game_id": "6647044",
-      "slot_watermark": "2026-11-29",
-      "record": "7-1",
-      "fetched": "2026-11-29"
+      "matchup": "UT @ Houston",
+      "result": "🟢 W 103-82",
+      "stakes": "November 29",
+      "game_id": "6666713",
+      "slot_watermark": "2026-11-30",
+      "record": "8-1",
+      "fetched": "2026-11-30"
     },
     "baseball": {
       "matchup": "UT @ VCU",
@@ -52,11 +52,11 @@
   "ranks": {
     "mbb": "9",
     "softball": "4",
-    "football": "7"
+    "football": "6"
   },
   "poll_records": {
     "mbb": "5-0",
     "softball": "49-12",
-    "football": "9-2"
+    "football": "10-2"
   }
 }
