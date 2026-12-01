@@ -32,17 +32,17 @@
 | Sport/Rank | Latest matchup | Result | Season |
 |---|---|---|:--:|
 | 🏈 Football (#6) | UT @ Vanderbilt | 🟢 W 26-12 - November 28 | 10-2 |
-| 🏀 Men's Basketball (#9) | UT @ Louisville | 🔴 L 64-84 - November 27 | 5-0 |
+| 🏀 Men's Basketball (#11) | UT @ Louisville | 🔴 L 64-84 - November 27 | 7-1 |
 | 🏀 Lady Vols Basketball | UT @ Houston | 🟢 W 103-82 - November 29 | 8-1 |
 | ⚾ Baseball | UT @ VCU | 🔴 L 4-5 - May 30 | 38-22 |
 | 🥎 Softball (#4) | UT @ Texas | 🔴 L 0-4 - WCWS National Semifinal | 49-12 |
 
 `WW91IGZvdW5kIGl0LCB5YXkuLi4uIPCfpZo=`
 
-**⏱️ Days since my last public contribution:** `70`
+**⏱️ Days since my last public contribution:** `71`
 > …but don't be fooled - legit contributions all ship to 🔒 **SECRET** private repos.
 
-**🧠 Fact of the day:** The first 1GB hard drive (1980, IBM 3380) weighed ~550 lbs and cost $40,000.
+**🧠 Fact of the day:** 'Hello, World!' comes from Kernighan's 1972 tutorial for the B language.
 
 <!-- PROFILE:END -->
 
