@@ -8,25 +8,25 @@
       "game_id": "6604032",
       "slot_watermark": "2026-11-24",
       "record": "10-2",
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-02"
     },
     "mbb": {
-      "matchup": "UT @ Louisville",
-      "result": "🔴 L 64-84",
-      "stakes": "November 27",
-      "game_id": "6664119",
-      "slot_watermark": "2026-12-01",
+      "matchup": "UT vs. Florida St.",
+      "result": "🟢 W 87-75",
+      "stakes": "December 1",
+      "game_id": "6652258",
+      "slot_watermark": "2026-12-02",
       "record": "7-1",
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-02"
     },
     "wbb": {
       "matchup": "UT @ Houston",
       "result": "🟢 W 103-82",
       "stakes": "November 29",
       "game_id": "6666713",
-      "slot_watermark": "2026-12-01",
+      "slot_watermark": "2026-12-02",
       "record": "8-1",
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-02"
     },
     "baseball": {
       "matchup": "UT @ VCU",
