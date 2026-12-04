@@ -33,16 +33,16 @@
 |---|---|---|:--:|
 | 🏈 Football (#6) | UT @ Vanderbilt | 🟢 W 26-12 - November 28 | 10-2 |
 | 🏀 Men's Basketball (#11) | UT vs. Florida St. | 🟢 W 87-75 - December 1 | 7-1 |
-| 🏀 Lady Vols Basketball | UT @ Houston | 🟢 W 103-82 - November 29 | 8-1 |
+| 🏀 Lady Vols Basketball | UT @ Virginia Tech | 🔴 L 74-75 - December 3 | 8-2 |
 | ⚾ Baseball | UT @ VCU | 🔴 L 4-5 - May 30 | 38-22 |
 | 🥎 Softball (#4) | UT @ Texas | 🔴 L 0-4 - WCWS National Semifinal | 49-12 |
 
 `WW91IGZvdW5kIGl0LCB5YXkuLi4uIPCfpZo=`
 
-**⏱️ Days since my last public contribution:** `73`
+**⏱️ Days since my last public contribution:** `74`
 > …but don't be fooled - legit contributions all ship to 🔒 **SECRET** private repos.
 
-**🧠 Fact of the day:** Git was written by Linus Torvalds in ~2 weeks in 2005 after a BitKeeper falling-out.
+**🧠 Fact of the day:** The QWERTY layout was designed in the 1870s to slow typists and prevent jams.
 
 <!-- PROFILE:END -->
 
