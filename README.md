@@ -32,17 +32,17 @@
 | Sport/Rank | Latest matchup | Result | Season |
 |---|---|---|:--:|
 | 🏈 Football (#7) | UT @ Vanderbilt | 🟢 W 26-12 - November 28 | 10-2 |
-| 🏀 Men's Basketball (#11) | UT vs. NC State | 🔴 L 78-79 - December 6 | 7-1 |
+| 🏀 Men's Basketball (#17) | UT vs. NC State | 🔴 L 78-79 - December 6 | 8-2 |
 | 🏀 Lady Vols Basketball | UT vs. Georgia St. | 🟢 W 111-54 - December 6 | 9-2 |
 | ⚾ Baseball | UT @ VCU | 🔴 L 4-5 - May 30 | 38-22 |
 | 🥎 Softball (#4) | UT @ Texas | 🔴 L 0-4 - WCWS National Semifinal | 49-12 |
 
 `WW91IGZvdW5kIGl0LCB5YXkuLi4uIPCfpZo=`
 
-**⏱️ Days since my last public contribution:** `77`
+**⏱️ Days since my last public contribution:** `78`
 > …but don't be fooled - legit contributions all ship to 🔒 **SECRET** private repos.
 
-**🧠 Fact of the day:** JavaScript was created in 10 days in 1995 by Brendan Eich.
+**🧠 Fact of the day:** The Apollo 11 guidance computer had ~4 KB of RAM - less than a single emoji today.
 
 <!-- PROFILE:END -->
 

@@ -8,25 +8,25 @@
       "game_id": "6604032",
       "slot_watermark": "2026-12-04",
       "record": "10-2",
-      "fetched": "2026-12-07"
+      "fetched": "2026-12-08"
     },
     "mbb": {
       "matchup": "UT vs. NC State",
       "result": "🔴 L 78-79",
       "stakes": "December 6",
       "game_id": "6651458",
-      "slot_watermark": "2026-12-07",
-      "record": "7-1",
-      "fetched": "2026-12-07"
+      "slot_watermark": "2026-12-08",
+      "record": "8-2",
+      "fetched": "2026-12-08"
     },
     "wbb": {
       "matchup": "UT vs. Georgia St.",
       "result": "🟢 W 111-54",
       "stakes": "December 6",
       "game_id": "6647916",
-      "slot_watermark": "2026-12-07",
+      "slot_watermark": "2026-12-08",
       "record": "9-2",
-      "fetched": "2026-12-07"
+      "fetched": "2026-12-08"
     },
     "baseball": {
       "matchup": "UT @ VCU",
@@ -50,12 +50,12 @@
     }
   },
   "ranks": {
-    "mbb": "11",
+    "mbb": "17",
     "softball": "4",
     "football": "7"
   },
   "poll_records": {
-    "mbb": "7-1",
+    "mbb": "8-2",
     "softball": "49-12",
     "football": "10-2"
   }
