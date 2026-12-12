@@ -32,17 +32,17 @@
 | Sport/Rank | Latest matchup | Result | Season |
 |---|---|---|:--:|
 | 🏈 Football (#7) | UT @ Vanderbilt | 🟢 W 26-12 - November 28 | 10-2 |
-| 🏀 Men's Basketball (#17) | UT vs. NC State | 🔴 L 78-79 - December 6 | 8-2 |
+| 🏀 Men's Basketball (#17) | UT @ Purdue | 🔴 L 63-90 - December 11 | 8-2 |
 | 🏀 Lady Vols Basketball | UT vs. N.C. Central | 🟢 W 131-41 - December 8 | 10-2 |
 | ⚾ Baseball | UT @ VCU | 🔴 L 4-5 - May 30 | 38-22 |
 | 🥎 Softball (#4) | UT @ Texas | 🔴 L 0-4 - WCWS National Semifinal | 49-12 |
 
 `WW91IGZvdW5kIGl0LCB5YXkuLi4uIPCfpZo=`
 
-**⏱️ Days since my last public contribution:** `81`
+**⏱️ Days since my last public contribution:** `82`
 > …but don't be fooled - legit contributions all ship to 🔒 **SECRET** private repos.
 
-**🧠 Fact of the day:** SQL was originally called SEQUEL, but the name was already trademarked.
+**🧠 Fact of the day:** Ada Lovelace wrote the first algorithm intended for a machine in the 1840s.
 
 <!-- PROFILE:END -->
 
