@@ -33,16 +33,16 @@
 |---|---|---|:--:|
 | 🏈 Football (#7) | UT @ Vanderbilt | 🟢 W 26-12 - November 28 | 10-2 |
 | 🏀 Men's Basketball (#17) | UT @ Purdue | 🔴 L 63-90 - December 11 | 8-2 |
-| 🏀 Lady Vols Basketball | UT vs. N.C. Central | 🟢 W 131-41 - December 8 | 10-2 |
+| 🏀 Lady Vols Basketball | UT @ UConn | 🔴 L 78-86 - December 12 | 10-3 |
 | ⚾ Baseball | UT @ VCU | 🔴 L 4-5 - May 30 | 38-22 |
 | 🥎 Softball (#4) | UT @ Texas | 🔴 L 0-4 - WCWS National Semifinal | 49-12 |
 
 `WW91IGZvdW5kIGl0LCB5YXkuLi4uIPCfpZo=`
 
-**⏱️ Days since my last public contribution:** `82`
+**⏱️ Days since my last public contribution:** `83`
 > …but don't be fooled - legit contributions all ship to 🔒 **SECRET** private repos.
 
-**🧠 Fact of the day:** Ada Lovelace wrote the first algorithm intended for a machine in the 1840s.
+**🧠 Fact of the day:** The 'save' icon is a floppy disk most developers under 30 have never held.
 
 <!-- PROFILE:END -->
 

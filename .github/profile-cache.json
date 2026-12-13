@@ -8,25 +8,25 @@
       "game_id": "6604032",
       "slot_watermark": "2026-12-12",
       "record": "10-2",
-      "fetched": "2026-12-12"
+      "fetched": "2026-12-13"
     },
     "mbb": {
       "matchup": "UT @ Purdue",
       "result": "🔴 L 63-90",
       "stakes": "December 11",
       "game_id": "6653106",
-      "slot_watermark": "2026-12-12",
+      "slot_watermark": "2026-12-13",
       "record": "8-2",
-      "fetched": "2026-12-12"
+      "fetched": "2026-12-13"
     },
     "wbb": {
-      "matchup": "UT vs. N.C. Central",
-      "result": "🟢 W 131-41",
-      "stakes": "December 8",
-      "game_id": "6649539",
-      "slot_watermark": "2026-12-12",
-      "record": "10-2",
-      "fetched": "2026-12-12"
+      "matchup": "UT @ UConn",
+      "result": "🔴 L 78-86",
+      "stakes": "December 12",
+      "game_id": "6647164",
+      "slot_watermark": "2026-12-13",
+      "record": "10-3",
+      "fetched": "2026-12-13"
     },
     "baseball": {
       "matchup": "UT @ VCU",
