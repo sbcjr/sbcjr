@@ -6,27 +6,27 @@
       "result": "🟢 W 26-12",
       "stakes": "November 28",
       "game_id": "6604032",
-      "slot_watermark": "2026-12-12",
+      "slot_watermark": "2026-12-15",
       "record": "10-2",
-      "fetched": "2026-12-14"
+      "fetched": "2026-12-15"
     },
     "mbb": {
       "matchup": "UT @ Purdue",
       "result": "🔴 L 63-90",
       "stakes": "December 11",
       "game_id": "6653106",
-      "slot_watermark": "2026-12-14",
-      "record": "8-2",
-      "fetched": "2026-12-14"
+      "slot_watermark": "2026-12-15",
+      "record": "8-3",
+      "fetched": "2026-12-15"
     },
     "wbb": {
       "matchup": "UT @ UConn",
       "result": "🔴 L 78-86",
       "stakes": "December 12",
       "game_id": "6647164",
-      "slot_watermark": "2026-12-14",
+      "slot_watermark": "2026-12-15",
       "record": "10-3",
-      "fetched": "2026-12-14"
+      "fetched": "2026-12-15"
     },
     "baseball": {
       "matchup": "UT @ VCU",
@@ -50,12 +50,12 @@
     }
   },
   "ranks": {
-    "mbb": "17",
+    "mbb": "25",
     "softball": "4",
     "football": "7"
   },
   "poll_records": {
-    "mbb": "8-2",
+    "mbb": "8-3",
     "softball": "49-12",
     "football": "10-2"
   }

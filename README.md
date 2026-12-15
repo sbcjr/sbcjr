@@ -32,17 +32,17 @@
 | Sport/Rank | Latest matchup | Result | Season |
 |---|---|---|:--:|
 | 🏈 Football (#7) | UT @ Vanderbilt | 🟢 W 26-12 - November 28 | 10-2 |
-| 🏀 Men's Basketball (#17) | UT @ Purdue | 🔴 L 63-90 - December 11 | 8-2 |
+| 🏀 Men's Basketball (#25) | UT @ Purdue | 🔴 L 63-90 - December 11 | 8-3 |
 | 🏀 Lady Vols Basketball | UT @ UConn | 🔴 L 78-86 - December 12 | 10-3 |
 | ⚾ Baseball | UT @ VCU | 🔴 L 4-5 - May 30 | 38-22 |
 | 🥎 Softball (#4) | UT @ Texas | 🔴 L 0-4 - WCWS National Semifinal | 49-12 |
 
 `WW91IGZvdW5kIGl0LCB5YXkuLi4uIPCfpZo=`
 
-**⏱️ Days since my last public contribution:** `84`
+**⏱️ Days since my last public contribution:** `85`
 > …but don't be fooled - legit contributions all ship to 🔒 **SECRET** private repos.
 
-**🧠 Fact of the day:** cURL, released in 1998, now ships in billions of devices including cars and TVs.
+**🧠 Fact of the day:** A byte wasn't always 8 bits - early machines used 6, 7, or 9-bit bytes.
 
 <!-- PROFILE:END -->
 
