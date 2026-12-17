@@ -32,17 +32,17 @@
 | Sport/Rank | Latest matchup | Result | Season |
 |---|---|---|:--:|
 | 🏈 Football (#7) | UT @ Vanderbilt | 🟢 W 26-12 - November 28 | 10-2 |
-| 🏀 Men's Basketball (#25) | UT @ Purdue | 🔴 L 63-90 - December 11 | 8-3 |
+| 🏀 Men's Basketball (#25) | UT vs. Morehead St. | 🟢 W 82-41 - December 16 | 8-3 |
 | 🏀 Lady Vols Basketball | UT vs. Alabama A&M | 🟢 W 91-48 - December 15 | 11-3 |
 | ⚾ Baseball | UT @ VCU | 🔴 L 4-5 - May 30 | 38-22 |
 | 🥎 Softball (#4) | UT @ Texas | 🔴 L 0-4 - WCWS National Semifinal | 49-12 |
 
 `WW91IGZvdW5kIGl0LCB5YXkuLi4uIPCfpZo=`
 
-**⏱️ Days since my last public contribution:** `86`
+**⏱️ Days since my last public contribution:** `87`
 > …but don't be fooled - legit contributions all ship to 🔒 **SECRET** private repos.
 
-**🧠 Fact of the day:** The Linux penguin is named Tux; Torvalds picked a penguin after being bitten by one.
+**🧠 Fact of the day:** The first domain ever registered was symbolics.com, in March 1985.
 
 <!-- PROFILE:END -->
 
