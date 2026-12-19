@@ -33,16 +33,16 @@
 |---|---|---|:--:|
 | 🏈 Football (#7) | UT @ Vanderbilt | 🟢 W 26-12 - November 28 | 10-2 |
 | 🏀 Men's Basketball (#25) | UT vs. Morehead St. | 🟢 W 82-41 - December 16 | 8-3 |
-| 🏀 Lady Vols Basketball | UT vs. Alabama A&M | 🟢 W 91-48 - December 15 | 11-3 |
+| 🏀 Lady Vols Basketball | UT vs. Baylor | 🟢 W 88-86 - December 18 | 12-3 |
 | ⚾ Baseball | UT @ VCU | 🔴 L 4-5 - May 30 | 38-22 |
 | 🥎 Softball (#4) | UT @ Texas | 🔴 L 0-4 - WCWS National Semifinal | 49-12 |
 
 `WW91IGZvdW5kIGl0LCB5YXkuLi4uIPCfpZo=`
 
-**⏱️ Days since my last public contribution:** `88`
+**⏱️ Days since my last public contribution:** `89`
 > …but don't be fooled - legit contributions all ship to 🔒 **SECRET** private repos.
 
-**🧠 Fact of the day:** The first computer "bug" was a literal moth, taped into Grace Hopper's 1947 logbook.
+**🧠 Fact of the day:** The term 'debugging' predates computers - engineers 'debugged' hardware for decades prior.
 
 <!-- PROFILE:END -->
 
