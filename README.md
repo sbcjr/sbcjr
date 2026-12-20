@@ -31,7 +31,7 @@
 
 | Sport/Rank | Latest matchup | Result | Season |
 |---|---|---|:--:|
-| 🏈 Football (#7) | UT @ Vanderbilt | 🟢 W 26-12 - November 28 | 10-2 |
+| 🏈 Football (#7) | UT vs. Iowa | 🔴 L 24-25 - December 19 | 10-2 |
 | 🏀 Men's Basketball (#25) | UT vs. Morehead St. | 🟢 W 82-41 - December 16 | 8-3 |
 | 🏀 Lady Vols Basketball | UT vs. Baylor | 🟢 W 88-86 - December 18 | 12-3 |
 | ⚾ Baseball | UT @ VCU | 🔴 L 4-5 - May 30 | 38-22 |
@@ -39,10 +39,10 @@
 
 `WW91IGZvdW5kIGl0LCB5YXkuLi4uIPCfpZo=`
 
-**⏱️ Days since my last public contribution:** `89`
+**⏱️ Days since my last public contribution:** `90`
 > …but don't be fooled - legit contributions all ship to 🔒 **SECRET** private repos.
 
-**🧠 Fact of the day:** The term 'debugging' predates computers - engineers 'debugged' hardware for decades prior.
+**🧠 Fact of the day:** Python is named after Monty Python, not the snake.
 
 <!-- PROFILE:END -->
 

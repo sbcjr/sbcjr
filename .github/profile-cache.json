@@ -2,31 +2,31 @@
   "contrib_anchor": "2026-09-21",
   "scores": {
     "football": {
-      "matchup": "UT @ Vanderbilt",
-      "result": "🟢 W 26-12",
-      "stakes": "November 28",
-      "game_id": "6604032",
+      "matchup": "UT vs. Iowa",
+      "result": "🔴 L 24-25",
+      "stakes": "December 19",
+      "game_id": "6677592",
       "slot_watermark": "2026-12-15",
       "record": "10-2",
-      "fetched": "2026-12-19"
+      "fetched": "2026-12-20"
     },
     "mbb": {
       "matchup": "UT vs. Morehead St.",
       "result": "🟢 W 82-41",
       "stakes": "December 16",
       "game_id": "6653108",
-      "slot_watermark": "2026-12-19",
+      "slot_watermark": "2026-12-20",
       "record": "8-3",
-      "fetched": "2026-12-19"
+      "fetched": "2026-12-20"
     },
     "wbb": {
       "matchup": "UT vs. Baylor",
       "result": "🟢 W 88-86",
       "stakes": "December 18",
       "game_id": "6647762",
-      "slot_watermark": "2026-12-19",
+      "slot_watermark": "2026-12-20",
       "record": "12-3",
-      "fetched": "2026-12-19"
+      "fetched": "2026-12-20"
     },
     "baseball": {
       "matchup": "UT @ VCU",
