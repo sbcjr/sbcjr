@@ -32,17 +32,17 @@
 | Sport/Rank | Latest matchup | Result | Season |
 |---|---|---|:--:|
 | 🏈 Football (#7) | UT vs. Iowa | 🔴 L 24-25 - December 19 | 10-2 |
-| 🏀 Men's Basketball (#25) | UT vs. Marist | 🟢 W 62-33 - December 20 | 8-3 |
-| 🏀 Lady Vols Basketball | UT vs. Baylor | 🟢 W 88-86 - December 18 | 12-3 |
+| 🏀 Men's Basketball (#24) | UT vs. Marist | 🟢 W 62-33 - December 20 | 10-3 |
+| 🏀 Lady Vols Basketball | UT vs. Morehead St. | 🟢 W 127-55 - December 21 | 13-3 |
 | ⚾ Baseball | UT @ VCU | 🔴 L 4-5 - May 30 | 38-22 |
 | 🥎 Softball (#4) | UT @ Texas | 🔴 L 0-4 - WCWS National Semifinal | 49-12 |
 
 `WW91IGZvdW5kIGl0LCB5YXkuLi4uIPCfpZo=`
 
-**⏱️ Days since my last public contribution:** `91`
+**⏱️ Days since my last public contribution:** `92`
 > …but don't be fooled - legit contributions all ship to 🔒 **SECRET** private repos.
 
-**🧠 Fact of the day:** The '@' in email was chosen by Ray Tomlinson in 1971 because it was unlikely to appear in names.
+**🧠 Fact of the day:** The first 1GB hard drive (1980, IBM 3380) weighed ~550 lbs and cost $40,000.
 
 <!-- PROFILE:END -->
 
